@@ -25,3 +25,8 @@ part-time/lectures/*/*.pptx
 
 # инструменты лектора и ассистента, см. tools/README.md
 tools/
+
+# локальный мусор
+.kaggle-pack/
+pt01/other_corpus.txt
+pt02/artifacts/python_corpus/
